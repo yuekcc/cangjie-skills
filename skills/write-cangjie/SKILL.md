@@ -168,7 +168,7 @@ cjpm run finished
 
 ## 参考资料
 
-- 语言手册 → <./manual>
-- cjc/cjpm 等工具指南 → <./tools>
-- 标准库 → <./std>
-- 扩展标准库 → <./stdx>
+- 语言手册 → <./manual/source_zh_cn>
+- cjc/cjpm 等工具指南 → <./tools/source_zh_cn/cmd-tools>
+- 标准库 → <./libs/std>
+- 扩展标准库 → <./libs/stdx>
